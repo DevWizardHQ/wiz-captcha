@@ -2,6 +2,12 @@
 
 All notable changes to `wiz-captcha` will be documented in this file.
 
+## v1.1.1 - 2026-12-04
+
+### Changes
+
+- Add Pest 5 and its plugins as supported development dependencies alongside Pest 4.
+
 ## v1.1.0 - 2026-10-30
 
 ### Changed
